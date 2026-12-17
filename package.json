@@ -1,0 +1,66 @@
+{
+  "name": "agh-harness-remote-p2p",
+  "version": "0.6.12",
+  "description": "Remote Harness P2P 协议原语：配对密钥校验、房间标识派生、有序分片编解码、信令帧校验与双向认证标签，全部基于 Node 内置 Web Crypto。",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "lib",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "agnes-plugin",
+    "webrtc",
+    "p2p",
+    "pairing",
+    "chunking"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0",
+    "node": ">=22"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools",
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "Remote Harness P2P 协议原语",
+          "summary": "生成与校验配对密钥、派生房间标识、编解码有序分片、校验信令帧并计算双向认证标签。",
+          "description": "把 Remote Harness 的 p2p 包转换为 AGH 社区插件：八个只读工具覆盖配对密钥生成与校验、房间标识派生、有序分片编解码、信令地址归一、SDP/ICE 帧校验、认证标签签发与验证，以及运行时能力探测；另附一份说明协议边界与排错的技能。实现只依赖 Node 内置 Web Crypto。",
+          "locales": {
+            "zh-CN": {
+              "displayName": "Remote Harness P2P 协议原语",
+              "summary": "生成与校验配对密钥、派生房间标识、编解码有序分片、校验信令帧并计算双向认证标签。",
+              "description": "把 Remote Harness 的 p2p 包转换为 AGH 社区插件：八个只读工具覆盖配对密钥生成与校验、房间标识派生、有序分片编解码、信令地址归一、SDP/ICE 帧校验、认证标签签发与验证，以及运行时能力探测；另附一份说明协议边界与排错的技能。实现只依赖 Node 内置 Web Crypto。"
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "tool",
+      "skills"
+    ],
+    "metadata": {
+      "displayName": "Remote Harness P2P 协议原语",
+      "summary": "生成与校验配对密钥、派生房间标识、编解码有序分片、校验信令帧并计算双向认证标签。",
+      "description": "把 Remote Harness 的 p2p 包转换为 AGH 社区插件：八个只读工具覆盖配对密钥生成与校验、房间标识派生、有序分片编解码、信令地址归一、SDP/ICE 帧校验、认证标签签发与验证，以及运行时能力探测；另附一份说明协议边界与排错的技能。实现只依赖 Node 内置 Web Crypto。",
+      "locales": {
+        "zh-CN": {
+          "displayName": "Remote Harness P2P 协议原语",
+          "summary": "生成与校验配对密钥、派生房间标识、编解码有序分片、校验信令帧并计算双向认证标签。",
+          "description": "把 Remote Harness 的 p2p 包转换为 AGH 社区插件：八个只读工具覆盖配对密钥生成与校验、房间标识派生、有序分片编解码、信令地址归一、SDP/ICE 帧校验、认证标签签发与验证，以及运行时能力探测；另附一份说明协议边界与排错的技能。实现只依赖 Node 内置 Web Crypto。"
+        }
+      }
+    }
+  }
+}

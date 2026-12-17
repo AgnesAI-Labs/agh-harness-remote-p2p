@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "agh-harness-remote-p2p",
+  "version": "0.6.12",
+  "canonicalId": "npm:ds-harness-remote-p2p@0.6.12",
+  "originRepo": "liguobao/ds-harness-remote",
+  "sourceDigest": "sha256:8892a37a7812db09355f0182405bd39153a4dc991cd07744eb2867cb874c195b",
+  "candidateDigest": "sha256:120017ad491c7db36245934669012867465350431ddc2c386c8e43b5c7082408",
+  "updatedAt": "2026-12-17T17:16:14.654Z"
+}
